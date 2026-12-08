@@ -1,7 +1,7 @@
 services:
   web:
     working_dir: $DIR
-    image: openjdk:24-ea-jdk
+    image: eclipse-temurin:27-jdk
     volumes:
       - ../:$DIR
     ports:
