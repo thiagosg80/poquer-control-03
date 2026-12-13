@@ -1,68 +1,74 @@
 [
   {
-    "nome": "aparicio",
+    "nome": "adicional",
+    "compra": 100,
+    "recompra": 100,
+    "isEliminado": true
+  },
+  {
+    "nome": "Alisson",
     "compra": 100,
     "recompra": 0,
     "isEliminado": false
   },
   {
-    "nome": "eduardo db",
+    "nome": "Edson",
+    "compra": 100,
+    "recompra": 100,
+    "isEliminado": false
+  },
+  {
+    "nome": "Flain",
     "compra": 100,
     "recompra": 100,
     "isEliminado": true
   },
   {
-    "nome": "claus",
+    "nome": "Flavio",
     "compra": 100,
     "recompra": 100,
     "isEliminado": true
   },
   {
-    "nome": "charles",
+    "nome": "José Elias",
+    "compra": 100,
+    "recompra": 100,
+    "isEliminado": true
+  },
+  {
+    "nome": "Klaus",
+    "compra": 100,
+    "recompra": 100,
+    "isEliminado": true
+  },
+  {
+    "nome": "Mario",
     "compra": 100,
     "recompra": 0,
     "isEliminado": true
   },
   {
-    "nome": "thiago",
+    "nome": "Rafa",
+    "compra": 100,
+    "recompra": 100,
+    "isEliminado": false
+  },
+  {
+    "nome": "Thiago",
     "compra": 100,
     "recompra": 0,
     "isEliminado": true
   },
   {
-    "nome": "fly",
+    "nome": "Vander",
     "compra": 100,
     "recompra": 0,
     "isEliminado": false
   },
   {
-    "nome": "lucas",
+    "nome": "Vini",
     "compra": 100,
     "recompra": 100,
-    "isEliminado": true
-  },
-  {
-    "nome": "mario",
-    "compra": 100,
-    "recompra": 100,
-    "isEliminado": true
-  },
-  {
-    "nome": "flavio",
-    "compra": 100,
-    "recompra": 100,
-    "isEliminado": true
-  },
-  {
-    "nome": "alexandre",
-    "compra": 100,
-    "recompra": 100,
-    "isEliminado": true
-  },
-  {
-    "nome": "vini",
-    "compra": 100,
-    "recompra": 0,
     "isEliminado": true
   }
 ]

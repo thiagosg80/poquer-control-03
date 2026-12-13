@@ -15,12 +15,12 @@
   { "minutes": 15, "seconds": 0, "smallBlind": 1000, "bigBlind": 2000, "ante": 100 },
   { "minutes": 15, "seconds": 0, "smallBlind": 1500, "bigBlind": 3000, "ante": 200 },
   { "minutes": 15, "seconds": 0, "smallBlind": 2000, "bigBlind": 4000, "ante": 300 },
-  { "minutes": 15, "seconds": 0, "smallBlind": 2500, "bigBlind": 5000, "ante": 500 },
-  { "minutes": 15, "seconds": 0, "smallBlind": 4000, "bigBlind": 8000, "ante": 700 },
-  { "minutes": 15, "seconds": 0, "smallBlind": 4500, "bigBlind": 9000, "ante": 800 },
-  { "minutes": 15, "seconds": 0, "smallBlind": 5000, "bigBlind": 10000, "ante": 900 },
-  { "minutes": 15, "seconds": 0, "smallBlind": 5500, "bigBlind": 11000, "ante": 1000 },
-  { "minutes": 15, "seconds": 0, "smallBlind": 6500, "bigBlind": 13000, "ante": 2000 },
-  { "minutes": 15, "seconds": 0, "smallBlind": 10000, "bigBlind": 20000, "ante": 4000 },
-  { "minutes": 15, "seconds": 0, "smallBlind": 15000, "bigBlind": 30000, "ante": 6000 }
+  { "minutes": 15, "seconds": 0, "smallBlind": 3000, "bigBlind": 5000, "ante": 1000 },
+  { "minutes": 15, "seconds": 0, "smallBlind": 4000, "bigBlind": 8000, "ante": 1000 },
+  { "minutes": 15, "seconds": 0, "smallBlind": 5000, "bigBlind": 9000, "ante": 1000 },
+  { "minutes": 15, "seconds": 0, "smallBlind": 5000, "bigBlind": 10000, "ante": 1000 },
+  { "minutes": 15, "seconds": 0, "smallBlind": 6000, "bigBlind": 11000, "ante": 0 },
+  { "minutes": 15, "seconds": 0, "smallBlind": 6000, "bigBlind": 13000, "ante": 0 },
+  { "minutes": 15, "seconds": 0, "smallBlind": 10000, "bigBlind": 20000, "ante": 0 },
+  { "minutes": 15, "seconds": 0, "smallBlind": 15000, "bigBlind": 30000, "ante": 0 }
 ]
